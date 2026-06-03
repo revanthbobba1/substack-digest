@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+require('dotenv').config();
 const config = require('./src/config');
 const { fetchMultipleCategories } = require('./src/fetchers/substack');
 const { summarizePosts, createDigest } = require('./src/summarizers/claude');
