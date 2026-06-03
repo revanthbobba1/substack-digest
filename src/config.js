@@ -5,7 +5,7 @@
 module.exports = {
   // Telegram Bot Configuration
   telegram: {
-    botToken: process.env.TELEGRAM_BOT_TOKEN || 'REDACTED',
+    botToken: process.env.TELEGRAM_BOT_TOKEN || '',
     chatId: process.env.TELEGRAM_CHAT_ID || ''
   },
 
